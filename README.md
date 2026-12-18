@@ -1,4 +1,4 @@
-# TPM-Spoofer
+# TPM-Spoofer(outdated for vgk,faceit,javelin,ricochet and other ac's...)
 
 A Windows tool for spoofing the TPM 2.0 Endorsement Key (EK) by modifying persistent handles.  
 Built using the `go-tpm` library.
